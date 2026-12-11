@@ -4,6 +4,9 @@ def generate_tree(directory, config, prefix=""):
     entries = sorted(directory.iterdir())
 
     for index, entry in enumerate(entries):
+        if entry.name in config["excluded_entries"]:
+            continue
+
         is_last = index == len(entries)-1 # check if it is the last entry
         is_directory = entry.is_dir()
 
