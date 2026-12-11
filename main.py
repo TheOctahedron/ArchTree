@@ -9,6 +9,7 @@ def main():
         validated_project_path = validate_path(project_path)
 
         configuration = configure_tree(validated_project_path)
+        print(f"\n\n{validated_project_path.name}/")
         generate_tree(*configuration)
 
     except (FileNotFoundError, NotADirectoryError) as error:
