@@ -1,15 +1,20 @@
 from pathlib import Path
 
 def generate_tree(directory, config, prefix=""):
-    entries = sorted(directory.iterdir())
+
+    match config["show_excluded_items"]:
+        case True:
+            entries = sorted(directory.iterdir())
+        case False:
+            entries = sorted(
+                entry for entry in directory.iterdir()
+                if entry.name not in config["excluded_entries"]
+            )
 
     for index, entry in enumerate(entries):
-        if entry.name in config["excluded_entries"]:
-            continue
 
         is_last = index == len(entries)-1 # check if it is the last entry
         is_directory = entry.is_dir()
-
 
         if is_last:
             branch = "└──"
