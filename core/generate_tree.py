@@ -17,9 +17,9 @@ def generate_tree(directory, config, prefix=""):
         is_directory = entry.is_dir()
 
         if is_last:
-            branch = "└──"
+            branch = "└── "
         else:
-            branch = "├──"
+            branch = "├── "
 
         tree_part = f"{prefix}{branch}{entry.name}"
 
