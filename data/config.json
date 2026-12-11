@@ -1,0 +1,7 @@
+{
+    "excluded_entries": [".git", "__pycache__", ".venv"],
+    "show_excluded_items": false, 
+
+    "show_arrows": false, 
+    "arrow_indent": 0
+}
