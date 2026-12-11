@@ -4,7 +4,7 @@
         "__pycache__",
         ".venv"
     ],
-    "enable_excluded_items": false,
-    "show_arrows": true,
-    "arrow_indent": 70
+    "show_excluded_items": false,
+    "show_arrows": false,
+    "arrow_indent": 0
 }

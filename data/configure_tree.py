@@ -25,7 +25,7 @@ def configure_tree(directory: Path) -> tuple[Path, dict, str]:
 
     config = load_config()
 
-    config["enable_excluded_items"] = configuration_input("\n\nShow excluded items from the directory tree (.git, __pycache__, ...)?")
+    config["show_excluded_items"] = configuration_input("\n\nShow excluded items from the directory tree (.git, __pycache__, ...)?")
     print("You can always change the excludes. PATH TO CONFIGS: '~/data/config.json'")
 
 
