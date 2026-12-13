@@ -1,10 +1,10 @@
-# ArchTree
+# OctaTree
 
 
 
 
 ## PURPOSE
-ArchTree - **CLI tool for developers, that generates beautiful directory trees for documentation and other purposes.**
+OctaTree - **CLI tool for developers, that generates beautiful directory trees for documentation and other purposes.**
 
 
 
@@ -18,7 +18,7 @@ ArchTree - **CLI tool for developers, that generates beautiful directory trees f
 Example:
 ```Bash
 Enter the path to the project directory 
-> C:/Users/octahedron/ArchTree
+> C:/Users/octahedron/OctaTree
 
 
 Show excluded items from the directory tree (.git, __pycache__, ...)? 
@@ -32,7 +32,7 @@ Enable arrows (←) to each item in the architectural tree?
 Disabled.
 
 
-ArchTree/
+OctaTree/
 ├── .gitignore
 ├── core/
 │   ├── __init__.py
@@ -77,7 +77,7 @@ pip install -e .
 
 ## Architecture
 ```Bash
-ArchTree/
+OctaTree/
 ├── .gitignore                     ← Git exclusion rules
 ├── core/                          ← Project logic
 │   ├── __init__.py                ← Core package initialization
