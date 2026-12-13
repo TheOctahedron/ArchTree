@@ -1,13 +1,79 @@
 # ArchTree
 
+
+
+
 ## PURPOSE
 ArchTree - **CLI tool for developers, that generates beautiful directory trees for documentation and other purposes.**
+
+
+
 
 ## FEATURES
 - Generate directory trees for documentation (Architecture).
 - Toggle the visibility of excluded items.
 - Toggle the visibility of arrows.
 - Control the arrow indent.
+
+Example:
+```Bash
+Enter the path to the project directory 
+> C:/Users/octahedron/ArchTree
+
+
+Show excluded items from the directory tree (.git, __pycache__, ...)? 
+[Y/N] N
+Disabled.
+You can always change the excludes. PATH TO CONFIGS: '~/data/config.json'
+
+
+Enable arrows (←) to each item in the architectural tree? 
+[Y/N] N
+Disabled.
+
+
+ArchTree/
+├── .gitignore
+├── core/
+│   ├── __init__.py
+│   ├── generate_tree.py
+│   ├── README.md
+│   └── validate_path.py
+├── data/
+│   ├── __init__.py
+│   ├── config.json
+│   ├── config_manager.py
+│   ├── configure_tree.py
+│   └── README.md
+├── LICENSE
+├── main.py
+├── pyproject.toml
+└── README.md
+```
+
+
+
+## REQUIREMENTS
+- Python 3.10+
+- No external runtime dependencies.
+
+
+
+
+## INSTALLATION
+
+**Default**
+```Bash
+pip install .
+```
+
+**Development**
+```Bash
+pip install -e .
+```
+
+
+
 
 ## Architecture
 ```Bash
