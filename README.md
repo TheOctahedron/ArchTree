@@ -15,6 +15,39 @@ OctaTree - **CLI tool for developers, that generates beautiful directory trees f
 - Toggle the visibility of arrows.
 - Control the arrow indent.
 
+
+
+
+## REQUIREMENTS
+- Python 3.10+
+- No external runtime dependencies.
+
+
+
+
+## INSTALLATION
+
+**Default**
+```Bash
+pip install .
+```
+
+**Development**
+```Bash
+pip install -e .
+```
+
+
+
+
+## USAGE
+After installing OctaTree, you can launch it from any terminal using:
+
+```Bash
+octatree
+```
+
+No need to manually execute main.py.
 Example:
 ```Bash
 Enter the path to the project directory 
@@ -49,27 +82,6 @@ OctaTree/
 ├── main.py
 ├── pyproject.toml
 └── README.md
-```
-
-
-
-## REQUIREMENTS
-- Python 3.10+
-- No external runtime dependencies.
-
-
-
-
-## INSTALLATION
-
-**Default**
-```Bash
-pip install .
-```
-
-**Development**
-```Bash
-pip install -e .
 ```
 
 
