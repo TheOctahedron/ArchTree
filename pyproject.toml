@@ -17,7 +17,7 @@ authors = [
 py-modules = ["main"]
 
 [tool.setuptools.packages.find]
-include = ["core*"]
+include = ["core*", "data*"]
 
 [project.scripts]
 octatree = "main:main"
