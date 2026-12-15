@@ -1,7 +1,10 @@
 import json
 from pathlib import Path
 
-CONFIG_PATH = Path("data/config.json")
+# __file__ - path to config_manager.py
+# .resolve() - lead to absolute path
+# .parent - get a parent directory
+CONFIG_PATH = Path(__file__).resolve().parent / "config.json" 
 
 def load_config():
     with open(CONFIG_PATH, "r", encoding="utf-8") as config:
