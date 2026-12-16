@@ -1,6 +1,6 @@
-from data.configure_tree import configure_tree
-from core.generate_tree import generate_tree
-from core.validate_path import validate_path
+from octatree.data.configure_tree import configure_tree
+from octatree.core.generate_tree import generate_tree
+from octatree.core.validate_path import validate_path
 
 def main():
     project_path = input("Enter the path to the project directory \n> ")

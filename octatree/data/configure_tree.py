@@ -1,5 +1,5 @@
 from pathlib import Path
-from data.config_manager import load_config, save_config
+from octatree.data.config_manager import load_config, save_config
 
 
 
