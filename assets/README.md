@@ -1,27 +1,27 @@
-# ASSETS
+# Assets
 
-## PURPOSE
+## Purpose
 'assets/' - **a directory for storing graphic data (pictures, screenshots).**
 
 
 
 
-## MODULES
+## Modules
 - pictures/
 - screenshots/
 
 
 
 
-## RESPONSIBILITIES
-'assets/pictures/' - **a directory for storing various graphic data (e.g. GIF)**
+## Responsibilities
+'assets/pictures/' - **a directory for storing various graphic data (e.g. GIF).**
 
-'assets/screenshots/' - **a directory for storing screenshots**
-
-
+'assets/screenshots/' - **a directory for storing screenshots.**
 
 
-# ARCHITECTURE
+
+
+# Architecture
 ```Bash
 ...
 ├── assets/            ← Project graphic data

@@ -1,20 +1,20 @@
-# CORE
+# Core
 
-## PURPOSE
+## Purpose
 
 'core/' – **the project's business logic**. It is responsible for two main tasks: **validation of entered path** and **the generation of a directory tree**.
 
 
 
 
-## MODULES
+## Modules
 - generate_tree.py
 - validate_path.py
 
 
 
 
-## RESPONSIBILITIES
+## Responsibilities
 'core/generate_tree.py' - **recursive generation of a directory tree with branches, using prefixes to ensure correct output.**
 
 'core/validate_path.py' - **validation of the entered directory path, error handling, and handling of the "." input.**

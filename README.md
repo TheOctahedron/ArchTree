@@ -3,13 +3,13 @@
 
 
 
-## PURPOSE
+## Purpose
 OctaTree - **CLI tool for developers, that generates beautiful directory trees for documentation and other purposes.**
 
 
 
 
-## FEATURES
+## Features
 - Generate directory trees for documentation (Architecture).
 - Toggle the visibility of excluded items.
 - Toggle the visibility of arrows.
@@ -18,14 +18,14 @@ OctaTree - **CLI tool for developers, that generates beautiful directory trees f
 
 
 
-## REQUIREMENTS
+## Requirements
 - Python 3.10+
 - No external runtime dependencies.
 
 
 
 
-## INSTALLATION
+## Installation
 
 **Default**
 ```Bash
@@ -40,7 +40,7 @@ pip install -e .
 
 
 
-## USAGE
+## Usage
 After installing OctaTree, you can launch it from any terminal using:
 
 ```Bash

@@ -1,13 +1,13 @@
-# DATA
+# Data
 
-## PURPOSE
+## Purpose
 
 'data/' – **a directory for project configuration**. It stores **configurations**, **a configuration module**, and **a configuration manager**.
 
 
 
 
-## MODULES
+## Modules
 - config.json
 - config_manager.py
 - configure_tree.py
@@ -15,7 +15,7 @@
 
 
 
-## RESPONSIBILITIES
+## Responsibilities
 'data/config.json' - **the configurations change as selections are made in 'configure_tree.py'.**
 
 'data/config_manager.py' - **handles loading and saving of configs.**
