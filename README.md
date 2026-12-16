@@ -67,19 +67,25 @@ Disabled.
 
 OctaTree/
 ├── .gitignore
-├── core/
-│   ├── __init__.py
-│   ├── generate_tree.py
+├── assets/
+│   ├── pictures/
 │   ├── README.md
-│   └── validate_path.py
-├── data/
-│   ├── __init__.py
-│   ├── config.json
-│   ├── config_manager.py
-│   ├── configure_tree.py
-│   └── README.md
+│   └── screenshots/
 ├── LICENSE
-├── main.py
+├── octatree/
+│   ├── __init__.py
+│   ├── core/
+│   │   ├── __init__.py
+│   │   ├── generate_tree.py
+│   │   ├── README.md
+│   │   └── validate_path.py
+│   ├── data/
+│   │   ├── __init__.py
+│   │   ├── config.json
+│   │   ├── config_manager.py
+│   │   ├── configure_tree.py
+│   │   └── README.md
+│   └── main.py
 ├── pyproject.toml
 └── README.md
 ```
@@ -91,19 +97,25 @@ OctaTree/
 ```Bash
 OctaTree/
 ├── .gitignore                     ← Git exclusion rules
-├── core/                          ← Project logic
-│   ├── __init__.py                ← Core package initialization
-│   ├── generate_tree.py           ← Recursive tree generator (branch-based)
-│   ├── README.md                  ← Documentation for core
-│   └── validate_path.py           ← Path validator (error handling)
-├── data/                          ← Configuration and data
-│   ├── __init__.py                ← Data package initialization
-│   ├── config_manager.py          ← Config Manager (handles loading and saving of configs)
-│   ├── config.json                ← Project configuration
-│   ├── configure_tree.py          ← Handles configuration selection
-│   └── README.md                  ← Documentation and data
+├── assets/                        ← Project graphic data
+│   ├── pictures/                  ← Directory with various graphic data
+│   ├── README.md                  ← Documentation for assets
+│   └── screenshots/               ← Directory for storing screenshots
 ├── LICENSE                        ← Project license
-├── main.py                        ← Application entry point
+├── octatree/                      ← Main directory
+│   ├── __init__.py                ← Main package initialization
+│   ├── core/                      ← Project logic
+│   │   ├── __init__.py            ← Core package initialization
+│   │   ├── generate_tree.py       ← Recursive tree generator (branch-based)
+│   │   ├── README.md              ← Documentation for core
+│   │   └── validate_path.py       ← Path validator (error handling)
+│   ├── data/                      ← Configuration and data
+│   │   ├── __init__.py            ← Data package initialization
+│   │   ├── config.json            ← Config Manager (handles loading and saving of configs)
+│   │   ├── config_manager.py      ← Project configuration
+│   │   ├── configure_tree.py      ← Handles configuration selection
+│   │   └── README.md              ← Documentation and data
+│   └── main.py                    ← Application entry point
 ├── pyproject.toml                 ← Project metadata and dependencies
 └── README.md                      ← Project overview and documentation
 ```
