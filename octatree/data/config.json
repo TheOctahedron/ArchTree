@@ -5,6 +5,6 @@
         ".venv"
     ],
     "show_excluded_items": false,
-    "show_arrows": true,
-    "arrow_indent": 40
+    "show_arrows": false,
+    "arrow_indent": 0
 }

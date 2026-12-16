@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "octatree"
-version = "1.0.0"
+version = "1.0.1"
 description = "A simple directory tree generator for documentation."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -13,14 +13,8 @@ authors = [
     { name = "Joseph", email = "joseph.octahedron@gmail.com" }
 ]
 
-[tool.setuptools]
-py-modules = ["main"]
-
 [tool.setuptools.packages.find]
-include = ["core*", "data*"]
-
-[tool.setuptools.package-data]
-data = ["config.json"]
+include = ["octatree*"]
 
 [project.scripts]
-octatree = "main:main"
+octatree = "octatree.main:main"
