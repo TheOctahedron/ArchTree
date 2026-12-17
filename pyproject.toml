@@ -14,6 +14,7 @@ authors = [
 ]
 
 [tool.setuptools.packages.find]
+where = ["src"]
 include = ["octatree*"]
 
 [project.scripts]
