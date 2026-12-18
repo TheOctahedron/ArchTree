@@ -20,5 +20,10 @@ include = ["octatree*"]
 [project.scripts]
 octatree = "octatree.main:main"
 
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0"
+]
+
 [tool.setuptools.package-data]
 octatree = ["data/config.json"]
