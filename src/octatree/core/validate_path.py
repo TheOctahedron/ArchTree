@@ -7,7 +7,7 @@ def validate_path(project_path: str) -> Path:
     if project_path == "":
         project_path = "."
     
-    result = Path(project_path)
+    result = Path(project_path).resolve()
 
     if not result.exists():
         raise FileNotFoundError("Project Path does not exist.")
